@@ -22,7 +22,7 @@ Halte bei jeder relevanten Aussage **Wortlaut, Fundstelle, Bedeutung und Grenze*
 
 ### Kopierbarer Eintrag auf Wunsch
 
-~~~text
+```text
 Quelle und Stelle     Q… / Z… · Bestand, Band, Seite, Aufnahme, Nr., Spalte
 Gesehen               Bild, Text, Index oder Erzählung · Lesestand
 Wortlaut              originalgetreu und mit Unsicherheiten
@@ -30,7 +30,7 @@ Einzelaussage         beteiligte Personen und präzise Rolle
 Prüfung               dafür, mögliche Alternative, Einwand
 Entscheidung          Status und Begründung · nicht belegte Details
 Änderung              bisheriger und neuer Stand, ggf. betroffene Akten
-~~~
+```
 
 Verwende vorhandene Kennungen. Ohne Einsicht ins Verzeichnis gelten neue Kürzel als Vorschläge. Bewahre Gegenbelege und die frühere Fassung. Führe keine Zusammenführung allein aufgrund deiner Analyse durch.
 

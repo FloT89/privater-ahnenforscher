@@ -15,4 +15,4 @@ Für die Familie nur eine eigene, geprüfte Lesefassung herausgeben. Die gesamte
 Für die regelmäßige Kontrolle genügt am Anfang ein Punkt aus vorlagen/Pruefplan.txt. Mit dem separaten KI-Arbeitsauftrag kannst du in einem anderen Chat auch ohne dieses Plugin weitermachen. Deine ausgefüllten Unterlagen bleiben bei dir.
 
 Das Handbuch liegt unter https://ahnenforscher.florian-tiefenbacher.chatgpt.site/downloads/Handbuch.pdf bereit. Beginne mit Seite 4. Seite 37 enthält die ausfüllbare Ahnentafel. Das Webseitenmuster im Vorlagenordner ist ein erfundenes Beispiel. Du brauchst dafür und für den Einstieg kein Online-Stammbaumkonto.
-Für die Familienansicht auf Android lies vorlagen/Android.txt und das Handbuch ab Seite 53. Die Handy-Vorlage enthält ein eigenes, erfundenes Beispiel. Entpacke sie getrennt von deiner privaten Mappe.
+Für die Familienansicht auf Android lies vorlagen/Android.txt und das Handbuch ab Seite 53. Dort findest du auch ein erfundenes Beispiel zum Ansehen.

@@ -496,16 +496,9 @@ eine bereits fremd gehostete Familien-App oder dort hinterlegte Konten.
   Beziehungsrichtung beim Perspektivwechsel fest. Zeige für zwei ausgewählte
   Personen einen der kürzesten belegten Wege mit der Rolle pro Schritt. Auch eine
   Ehe kann auf dem Weg liegen. Ziehe ohne weiteren Beleg keine biologischen Schlüsse.
-- Liegt das Ahnenforscher-Plugin mit Dateien vor, verwende im Verzeichnis
-  skills/familiengeschichte das Werkzeug scripts/handyansicht.py. Bei der separaten
-  Handy-Vorlage liegt scripts direkt im entpackten Ordner. Probiere dort zuerst
-  python -B scripts/handyansicht.py assets/papierbach.json Probe.zip
-  Für eigene Daten unterstützt python -B scripts/erste_person.py eine Person am PC.
-  Beantworte die persönlichen Freigabefragen nie an meiner Stelle. Mit einer
-  von mir geprüften, freigegebenen Kopie lautet der Aufruf beispielsweise
-  python -B scripts/handyansicht.py Auswahl.json Familie-01.zip
-  Die Eingabedatei verbleibt privat. Eine existierende Ausgabe nie überschreiben.
-- Wenn diese Hilfsprogramme fehlen, erstelle aus der freigegebenen Auswahl ein
+- Beantworte die persönlichen Freigabefragen nie an meiner Stelle. Die Eingabedatei
+  verbleibt privat. Eine existierende Ausgabe nie überschreiben.
+- Erstelle aus der freigegebenen Auswahl ein
   unabhängiges, statisches Paket. Es genügt index.html mit lokaler Navigation,
   einer Datei app.webmanifest und neutralen PNG-Symbolen in 192 und 512 Pixeln.
   Verwende im Manifest einen neutralen Namen, die Startadresse ./index.html,

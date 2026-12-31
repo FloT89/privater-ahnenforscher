@@ -12,7 +12,7 @@ Behalte das Format `ahnenforscher-1` und die Kennungen dauerhaft bei. Ändert si
 
 Folgende **erfundene Ausschnitte** zeigen je ein Element der gleichnamigen Listen. Nicht in ein echtes Archiv übernehmen. Das Feld `ausgang` auf oberster Ebene ist eine vorhandene P-Kennung oder null. `weiter` enthält die nächste erlaubte Handlung oder bleibt leer. Die Schlüssel in jeder Beispielzeile sind das Grundformat. In Beziehungen ist `gruppe` optional.
 
-~~~json
+```json
 {
   "personen": [
     {"id":"P0004","name":"Marta Lind","status":"verstorben","zeigen":false},
@@ -32,7 +32,7 @@ Folgende **erfundene Ausschnitte** zeigen je ein Element der gleichnamigen Liste
   ],
   "journal": ["Eintrag 9 betrifft das andere Kind. Vergleich vom 31.12.2026."]
 }
-~~~
+```
 
 - Vergib Kennungen mit passendem Buchstaben und mindestens vier Ziffern. Gib eine frühere Kennung niemals einer anderen Person. Programmnummern nur als separate Zuordnung führen. Änderungen, alte Kennungen, Abweichungen und Gründe in `journal` als Liste von Texten bewahren. Keine Passwörter, Zugangslinks oder Schlüssel ablegen.
 - Personenstatus ist `lebend`, `verstorben` oder `unbekannt`. Ein fehlender Sterbeeintrag klärt den Status nicht. Beziehungsarten sind `elternteil` vom Kind zum Elternteil, `paar` und `andere`. Die Rolle beschreibt die zweite Person aus Sicht der ersten. Pflege, Adoption, im Eintrag genannte und biologische Elternschaft ausdrücklich unterscheiden. Eine gemeinsame Elternschaft allein ist keine Ehe.
