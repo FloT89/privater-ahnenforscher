@@ -17,7 +17,7 @@ EREIGNISSE = {
     "wohnsitz": "RESI", "wohnort": "RESI", "auswanderung": "EMIG", "einwanderung": "IMMI",
     "einbürgerung": "NATU", "volkszählung": "CENS",
 }
-TRAUUNG = {"trauung", "heirat", "hochzeit", "eheschließung"}
+TRAUUNG = {"trauung", "heirat", "hochzeit", "eheschliessung"}  # nach casefold()
 NAMENSTEILE = {"von", "vom", "van", "de", "der", "den", "zu", "zum", "zur", "ten", "ter", "della", "di", "da"}
 FELDER = {"personen": {"nachname"}, "aussagen": {"datum", "ort", "wert"}}
 SCHUTZNAME = "Geschützte Person"
@@ -100,11 +100,12 @@ def geschlecht(rollen):
 
 
 def ehe_belegt(rolle):
-    """Partnerschaft, Verlobung oder verneinte Ehe erzeugen keine Eheschließung."""
-    r = rolle.casefold()
-    return bool(re.search(r"\behe(?:mann|frau|partner|gatt|paar|schließung)|gatt(?:e|in)\b|verheirat|\bheirat|\btrauung|"
-                          r"\bbräutigam|\bbraut\b", r)
-                and not re.search(r"nicht|unver|außerehe|unehe|ähnlich|verlob|geplant|angeblich", r))
+    """Nur eine ausdrückliche Eheangabe zählt. Brautleute können erst aufgeboten sein."""
+    if re.search(r"aufgebot|ankündig|verlob|geplant|beabsichtigt|angeblich|nicht|\bkein\w*|\?",
+                 rolle.casefold()):
+        return False
+    return bool(re.fullmatch(r"ehe(?:mann|frau|partner(?:in)?|paar|schliessung)|(?:ehe)?gatt(?:e|in)|"
+                             r"verheiratet|heirat|trauung", rollenkern(rolle).strip()))
 
 
 def elternart(rolle):
@@ -235,8 +236,9 @@ def exportieren(stand, vollstaendig=False):
     for a in aussagen:
         art = a["art"].strip().casefold()
         paare = partner.get(a["person"], set())
-        if art in TRAUUNG and len(paare) == 1 and len(trautage[a["person"]]) == 1:
-            f = familie((a["person"], *paare))
+        # Auch eine einzige erfasste Paarbeziehung kann bloß ein späteres Aufgebot sein.
+        f = familie((a["person"], *paare)) if art in TRAUUNG and len(paare) == 1 else None
+        if f and f["ehe"] and len(trautage[a["person"]]) == 1:
             schluessel = " ".join(a["datum"].casefold().split())
             f["trauungen"].setdefault(schluessel, []).append(a)
         else:

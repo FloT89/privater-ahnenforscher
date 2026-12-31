@@ -15,6 +15,7 @@ Die Befehle sind für die Assistenz und gelten vom Ordner dieser Fähigkeit aus.
 - Personen mit dem Status `lebend` oder `unbekannt` erscheinen ohne Namen und Angaben als „Geschützte Person“. Ihre Verbindung bleibt erhalten. Steht ihr vollständiger Name noch in einem anderen Text, bricht der Export ab. Er erkennt keine Umschreibungen, Kosenamen oder einzelnen Vornamen. Lies die Datei vor einer Weitergabe.
 - `--vollstaendig` nimmt auch diese Personen mit Namen auf. Nur auf ausdrücklichen Wunsch und für ein privates Programm auf dem eigenen Gerät verwenden, nie für einen Onlinedienst oder eine Weitergabe.
 - Eine Familie entsteht nur aus den Eltern, die für das jeweilige Kind belegt sind. Geschwister können deshalb in getrennten Familien stehen. Adoption und Pflege werden als solche gekennzeichnet. Stiefeltern und andere Verbindungen stehen als Notiz bei der Person. Aus gemeinsamer Elternschaft wird keine Ehe.
+- Eine Rolle wie „Ehemann“ belegt eine Ehe. „Braut“, „Bräutigam“ und ein Aufgebot reichen dafür nicht aus. Lässt sich eine Trauung keinem eindeutig als verheiratet erfassten Paar zuordnen, bleibt sie als Ereignis bei der Person erhalten.
 - GEDCOM 5.5.1 kennt je Familie nur die Plätze HUSB und WIFE. Bei zwei Männern, zwei Frauen oder unbekanntem Geschlecht belegen sie bloß einen technischen Platz. Das Geschlecht wird nur eingetragen, wenn eine belegte Rolle wie „Mutter“ oder „Ehemann“ es nennt.
 
 ## Namen, Daten und Orte genauer angeben
