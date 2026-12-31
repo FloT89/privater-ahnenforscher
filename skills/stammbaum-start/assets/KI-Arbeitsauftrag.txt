@@ -406,7 +406,7 @@ F. Praktische Probe mit einer Baumgrafik
    anklickbare Datei wünsche, erstelle mit mir zusätzlich ein lokales Register
    als index.html mit einem eindeutigen Ziel je Person. Verwende etwa ein
    h2-Element mit id="marta", darunter den freigegebenen Familientext,
-   einen genauen Quellenhinweis und einen Verweis auf baum.svg. Erkläre mir
+   einen genauen Quellenhinweis und einen Rückweg zur Grafik. Erkläre mir
    das Speichern als UTF-8 im Texteditor und wie ich die Endungen kontrolliere.
    Ein möglicher Weg für die grafische Anordnung ist Graphviz. Prüfe mit
    dot -V, ob das Programm vorhanden ist. Im leeren Testordner kann die
@@ -424,10 +424,10 @@ F. Praktische Probe mit einer Baumgrafik
 
    Ergänze im Register für die Übung die Ziele johann, eva und marta. Die
    beiden Beschriftungen beschreiben nur die in der Quelle genannten Rollen.
-   Erzeuge mit dot -Tsvg baum.gv -o baum.svg eine neue Grafik, falls das
+   Erzeuge daraus mit Graphviz eine neue Vektorgrafik, falls das
    Ziel frei ist. Öffne sie direkt im Browser. Teste alle drei Wege in den Text,
-   die Belegstelle und die Rückkehr über einen Link auf baum.svg. Prüfe alles
-   noch einmal in einer separaten Kopie mit nur index.html und baum.svg.
+   die Belegstelle und die Rückkehr über einen Link auf die Grafik. Prüfe alles
+   noch einmal in einer separaten Kopie mit nur dem Register und der Grafik.
    Halte Übungsdaten vom eigenen Baum getrennt. Bei einer Änderung korrigiere
    zuerst die Akte, dann die Beziehung im Baum und danach die Ausgabedateien.
    Technische Referenz https://graphviz.org/doc/info/command.html
@@ -500,7 +500,7 @@ eine bereits fremd gehostete Familien-App oder dort hinterlegte Konten.
   verbleibt privat. Eine existierende Ausgabe nie überschreiben.
 - Erstelle aus der freigegebenen Auswahl ein
   unabhängiges, statisches Paket. Es genügt index.html mit lokaler Navigation,
-  einer Datei app.webmanifest und neutralen PNG-Symbolen in 192 und 512 Pixeln.
+  und einer Datei app.webmanifest. Bilder für den Startbildschirm liefere ich selbst.
   Verwende im Manifest einen neutralen Namen, die Startadresse ./index.html,
   den Geltungsbereich ./ und display standalone. Zeige Namen als Text und bilde
   interne Links aus lokalen Nummern. Verwende keine fremden Skripte oder Dienste,

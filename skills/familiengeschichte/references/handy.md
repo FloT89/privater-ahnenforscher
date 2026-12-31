@@ -18,7 +18,7 @@ Erzeuge eine neue Datei unter einem freien Namen. Wenn du keine Dateien ausgeben
 - Große Schrift, gut treffbare Schaltflächen, kein seitliches Verschieben auf einem schmalen Bildschirm. Bedienung auch mit der Tastatur.
 - Alles in einer Datei. Keine externen Schriften, Bilder, Dienste oder Zähler und keine Ablage von Familiendaten im Browser. Namen und Texte immer als Text einfügen, nie als HTML.
 
-Soll die Ansicht später als App auf dem Startbildschirm liegen, gehören ein neutrales Webmanifest und zwei neutrale PNG-Symbole mit 192 und 512 Pixeln daneben. Auch dann bleiben Familienname und Personen aus App-Name, Dateinamen und Adresse heraus. Die Installation braucht eine geeignete HTTPS-Adresse.
+Soll die Ansicht später als App auf dem Startbildschirm liegen, gehört ein neutrales Webmanifest daneben. Die Bilder für den Startbildschirm liefert der Nutzer selbst. Auch dann bleiben Familienname und Personen aus App-Name, Dateinamen und Adresse heraus. Die Installation braucht eine geeignete HTTPS-Adresse.
 
 ## Prüfen
 

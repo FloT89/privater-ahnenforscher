@@ -44,7 +44,7 @@ Es gibt keinen Server für Stammbäume. Dein Baum steht in einer Datei, dem Arbe
 ## Was das Plugin sendet und ausführt
 
 - **Recherchedienst.** Ein Aufruf geht an `https://ahnenforscher.ftfuture89.com/mcp`. Übertragen werden nur Auswahlwerte wie Ort, Land, Ereignis oder Buchart sowie historische Jahreszahlen, Daten und Altersangaben. Für Namen, Adressen, Dateien und Notizen gibt es keine Eingabefelder. Der Dienst speichert keine Suchhistorie. Beim Betrieb fallen technische Verbindungsdaten an.
-- **Keine Programme.** Das Plugin besteht aus Anleitungen, Textvorlagen und Bildern. Wenn Claude für eine Ausgabe selbst Code schreibt und ausführt, geschieht das in deiner Claude-Umgebung und nach deren Einstellungen.
+- **Keine Programme.** Das Plugin besteht aus Anleitungen und Textvorlagen. Wenn Claude für eine Ausgabe selbst Code schreibt und ausführt, geschieht das in deiner Claude-Umgebung und nach deren Einstellungen.
 - **Keine Hintergrundarbeit.** Das Plugin enthält keine Hooks, keine Zeitpläne und keine Zugangsdaten. Es veröffentlicht, bestellt und verschickt nichts.
 - **Deine Eingaben in Claude** verarbeitet Anthropic nach den Einstellungen deines Kontos. Gib keine Daten Minderjähriger, Adressen, Ausweisnummern oder Passwörter ein. Verwende für Lebende Kürzel.
 

@@ -17,7 +17,7 @@ SCHÜTZE DIE ANSICHT VOR DEM HOCHLADEN
 Die Datei hat keine eigene Anmeldung. Bewahre sie geschützt auf. Nutze zum Üben nur Papierbach. Für echte Familien ist eine eigene HTTPS-Adresse mit vorgeschalteter Anmeldung für die gesamte Website nötig. Seiten 29 bis 32 und 56 bis 58 erklären die Einrichtung. Teste getrennt ohne Anmeldung, mit berechtigtem Zugang und mit einem ausgeschlossenen Zugang. Berücksichtige direkte Dateiadressen, alternative Adressen, Vorschauen, Zwischenspeicher und alte Fassungen. Nie das gesamte Projekt oder den Arbeitsstand hochladen.
 
 INSTALLIEREN
-Eine lokale Datei ist eine Vorschau. Für ein Symbol auf dem Startbildschirm öffne die geschützte Adresse in Chrome für Android, melde dich an und öffne das Menü mit den drei Punkten. Wähle je nach Anzeige „Installieren und Verknüpfung erstellen“ oder „Zum Startbildschirm hinzufügen“ und dann „Installieren“. Fehlt diese Auswahl, lies im Browser. Neue Inhalte entstehen durch eine neue, geprüfte Ausgabe. Widerrufene Rechte online entfernen und bereits verteilte Kopien gesondert klären.
+Eine lokale Datei ist eine Vorschau. Für eine Verknüpfung auf dem Startbildschirm öffne die geschützte Adresse in Chrome für Android, melde dich an und öffne das Menü mit den drei Punkten. Wähle je nach Anzeige „Installieren und Verknüpfung erstellen“ oder „Zum Startbildschirm hinzufügen“ und dann „Installieren“. Fehlt diese Auswahl, lies im Browser. Neue Inhalte entstehen durch eine neue, geprüfte Ausgabe. Widerrufene Rechte online entfernen und bereits verteilte Kopien gesondert klären.
 
 Hilfe zur Installation
 https://support.google.com/chrome/answer/9658361?hl=de&co=GENIE.Platform%3DAndroid
