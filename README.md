@@ -27,12 +27,6 @@ Dazu kommt der Recherchedienst „Ahnenforscher“ mit fünf Werkzeugen, die nur
 
 ## Einrichten
 
-In Claude Code:
-
-```text
-/plugin install ahnenforscher --marketplace FloT89/privater-ahnenforscher
-```
-
 In Claude im Web und in der Desktop-App öffnest du die [Plugin-Seite](https://claude.ai/customize/plugins) und fügst das Plugin dort hinzu. Verbinde den Recherchedienst auf der Seite des Plugins unter „Connectors“. Er braucht weder Konto noch Passwort. Ohne ihn funktioniert alles außer den fünf Werkzeugen.
 
 Familienbuch, Handyansicht, Arbeitsmappe, GEDCOM-Prüfung und GEDCOM-Export erstellt Claude nach den Anleitungen in den Skills. Das Plugin enthält dafür keine Programme. Damit Claude dir Dateien geben kann, muss das Erstellen von Dateien in deinen Einstellungen eingeschaltet sein.
@@ -45,7 +39,7 @@ Es gibt keinen Server für Stammbäume. Dein Baum steht in einer Datei, dem Arbe
 
 - **Recherchedienst.** Ein Aufruf geht an `https://ahnenforscher.ftfuture89.com/mcp`. Übertragen werden nur Auswahlwerte wie Ort, Land, Ereignis oder Buchart sowie historische Jahreszahlen, Daten und Altersangaben. Für Namen, Adressen, Dateien und Notizen gibt es keine Eingabefelder. Der Dienst speichert keine Suchhistorie. Beim Betrieb fallen technische Verbindungsdaten an.
 - **Keine Programme.** Das Plugin besteht aus Anleitungen und Textvorlagen. Wenn Claude für eine Ausgabe selbst Code schreibt und ausführt, geschieht das in deiner Claude-Umgebung und nach deren Einstellungen.
-- **Keine Hintergrundarbeit.** Das Plugin enthält keine Hooks, keine Zeitpläne und keine Zugangsdaten. Es veröffentlicht, bestellt und verschickt nichts.
+- **Keine Hintergrundarbeit.** Das Plugin arbeitet nur, wenn du es verwendest. Es veröffentlicht, bestellt und verschickt nichts.
 - **Deine Eingaben in Claude** verarbeitet Anthropic nach den Einstellungen deines Kontos. Gib keine Daten Minderjähriger, Adressen, Ausweisnummern oder Passwörter ein. Verwende für Lebende Kürzel.
 
 [Datenschutz / Privacy policy](https://ahnenforscher.florian-tiefenbacher.chatgpt.site/datenschutz) · [Nutzungsbedingungen](https://ahnenforscher.florian-tiefenbacher.chatgpt.site/nutzung)
@@ -65,7 +59,7 @@ KI kann Namen falsch lesen und Menschen verwechseln. Prüfe jede Zuordnung am Or
 
 Privater Ahnenforscher is a German-language plugin for family history research. Five skills cover getting started, reading historical records, planning archive searches, checking a GEDCOM file, and producing a family book, a mobile reading copy or a GEDCOM 5.5.1 export. Claude can answer in your language, while templates and output are in German.
 
-A read-only research service at `ahnenforscher.ftfuture89.com` suggests archives, historical place names and parish registers and converts Julian and Gregorian dates. It receives catalogue choices and historical numbers only, needs no account and does not look up people. The plugin contains instructions, text templates and images only, no programs.
+A read-only research service at `ahnenforscher.ftfuture89.com` suggests archives, historical place names and parish registers and converts Julian and Gregorian dates. It receives catalogue choices and historical numbers only, needs no account and does not look up people. The plugin contains instructions and text templates only, no programs.
 
 Try: "Start with the Papierbach exercise", "Which records could show where my great-grandfather lived in Vienna in 1920?" or "Convert 18 February 1700 from the Julian to the Gregorian calendar."
 

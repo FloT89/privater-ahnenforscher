@@ -12,7 +12,7 @@ Diese Arbeitsmappe bleibt bei dir. Jede Familie beginnt mit einer eigenen Kopie.
 
 Für die Familie nur eine eigene, geprüfte Lesefassung herausgeben. Die gesamte Arbeitsmappe enthält private Notizen. Sie gehört weder in eine Veröffentlichung noch als Ganzes in einen Chat.
 
-Für die regelmäßige Kontrolle genügt am Anfang ein Punkt aus vorlagen/Pruefplan.txt. Mit dem separaten KI-Arbeitsauftrag kannst du in einem anderen Chat auch ohne dieses Plugin weitermachen. Deine ausgefüllten Unterlagen bleiben bei dir.
+Für die regelmäßige Kontrolle genügt am Anfang ein Punkt aus vorlagen/Pruefplan.txt. Mit deiner Notiz in privat/Weiterarbeit.txt kannst du auch in einem anderen Chat weitermachen. Deine ausgefüllten Unterlagen bleiben bei dir.
 
-Das Handbuch liegt unter https://ahnenforscher.florian-tiefenbacher.chatgpt.site/downloads/Handbuch.pdf bereit. Beginne mit Seite 4. Seite 37 enthält die ausfüllbare Ahnentafel. Das Webseitenmuster im Vorlagenordner ist ein erfundenes Beispiel. Du brauchst dafür und für den Einstieg kein Online-Stammbaumkonto.
+Das Handbuch liegt unter https://ahnenforscher.florian-tiefenbacher.chatgpt.site/downloads/Handbuch.pdf bereit. Beginne mit Seite 4. Seite 37 enthält die ausfüllbare Ahnentafel. Du brauchst für den Einstieg kein Online-Stammbaumkonto.
 Für die Familienansicht auf Android lies vorlagen/Android.txt und das Handbuch ab Seite 53. Dort findest du auch ein erfundenes Beispiel zum Ansehen.

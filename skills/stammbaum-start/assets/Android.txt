@@ -20,4 +20,4 @@ INSTALLIEREN
 Eine lokale Datei ist eine Vorschau. Für eine Verknüpfung auf dem Startbildschirm öffne die geschützte Adresse in Chrome für Android, melde dich an und öffne das Menü mit den drei Punkten. Wähle je nach Anzeige „Installieren und Verknüpfung erstellen“ oder „Zum Startbildschirm hinzufügen“ und dann „Installieren“. Fehlt diese Auswahl, lies im Browser. Neue Inhalte entstehen durch eine neue, geprüfte Ausgabe. Widerrufene Rechte online entfernen und bereits verteilte Kopien gesondert klären.
 
 Hilfe zur Installation
-https://support.google.com/chrome/answer/9658361?hl=de&co=GENIE.Platform%3DAndroid
+https://support.google.com/chrome/answer/9658361?hl=de
