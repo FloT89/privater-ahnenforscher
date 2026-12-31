@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ahnenforscher": {
+      "type": "http",
+      "url": "https://ahnenforscher.ftfuture89.com/mcp"
+    }
+  }
+}

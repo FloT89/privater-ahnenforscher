@@ -1,0 +1,14 @@
+{
+  "name": "privater-ahnenforscher",
+  "owner": {
+    "name": "Florian Tiefenbacher"
+  },
+  "description": "Familienforschung mit Quellen für Claude",
+  "plugins": [
+    {
+      "name": "ahnenforscher",
+      "source": "./",
+      "description": "Familienforschung mit Belegen: Archive und Kirchenbücher finden, alte Einträge lesen, GEDCOM prüfen und exportieren, Familienbuch erstellen. Genealogy research in German for Austria, Germany, Switzerland and Czechia."
+    }
+  ]
+}
